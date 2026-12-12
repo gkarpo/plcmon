@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plcmon"
+version = "0.3.1"
+description = "Discover HomePlug AV/AV2 powerline adapters (devolo dLAN) and measure two-way PHY rates between any pair"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+  { name = "George Karpodinis", email = "1519852+gkarpo@users.noreply.github.com" },
+]
+keywords = ["homeplug", "powerline", "devolo", "dlan", "plc", "monitoring"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: System Administrators",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Topic :: System :: Networking :: Monitoring",
+]
+dependencies = []
+
+[project.scripts]
+plcmon = "plcmon.cli:main"
+
+[project.gui-scripts]
+plcmon-gui = "plcmon.cli:main_gui"
+
+[project.urls]
+Homepage = "https://github.com/gkarpo/plcmon"
+
+[tool.setuptools.packages.find]
+where = ["src"]
